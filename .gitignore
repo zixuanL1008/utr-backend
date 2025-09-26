@@ -1,0 +1,33 @@
+﻿# venv / 缓存 / 构建产物
+.venv/
+env/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.cache/
+logs/
+log/
+
+# 运行输出与压缩包
+outputs/
+*.zip
+
+# 大型二进制库（防止把 Python 动态库推上去）
+*.dll
+*.lib
+*.pyd
+*.so
+*.whl
+
+# 模型权重：默认忽略，但允许 models/ 下的权重进入仓库
+*.h5
+*.pkl
+*.pth
+*.pt
+!models/*.h5
+!models/*.pkl
+!models/*.pth
+!models/*.pt

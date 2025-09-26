@@ -1,0 +1,11 @@
+﻿.git
+__pycache__/
+*.pyc
+*.ipynb
+outputs/*
+.cache/
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
